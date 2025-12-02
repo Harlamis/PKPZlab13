@@ -1,0 +1,13 @@
+﻿<Window x:Class="Task2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Task1 Number Recognizer" Height="450" Width="800">
+    <Grid>
+        <StackPanel Margin="10">
+            <Button Name="ProcessBtn" Content="Process File" Click="ProcessBtn_Click" Margin="0,0,0,10"/>
+            <TextBox Name="InputTxt" Height="100" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
+            <TextBox Name="OutputTxt" Height="100" Margin="0,10,0,0" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
+            <TextBox Name="LogTxt" Height="150" Margin="0,10,0,0" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
+        </StackPanel>
+    </Grid>
+</Window>
